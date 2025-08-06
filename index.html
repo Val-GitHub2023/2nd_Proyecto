@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+  <title>Contacto Unidad 4</title>
+</head>
+<body>
+  <form id="contacto-form">
+    <label>Nombre*<br><input type="text" id="nombre"></label><br>
+    <label>Apellido*<br><input type="text" id="apellido"></label><br>
+    <label>Teléfono<br><input type="tel" id="telefono"></label><br>
+    <label>Email*<br><input type="email" id="email"></label><br>
+    <label>Tipo de contacto*<br>
+      <select id="tipo">
+        <option value="">--Seleccione--</option>
+        <option value="Soporte">Soporte</option>
+        <option value="Ventas">Ventas</option>
+      </select>
+    </label><br>
+    <label>Asunto*<br><input type="text" id="asunto"></label><br>
+    <label>Descripción*<br><textarea id="descripcion"></textarea></label><br>
+    <button type="submit">Enviar</button>
+  </form>
+
+  <div id="respuesta"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
